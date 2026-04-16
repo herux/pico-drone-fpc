@@ -1,0 +1,6 @@
+build/
+third_party/pico-fpc/build/
+*.ppu
+*.o
+*.elf
+*.uf2

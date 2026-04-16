@@ -1,0 +1,3 @@
+[submodule "third_party/pico-fpc"]
+	path = third_party/pico-fpc
+	url = https://github.com/herux/pico-fpc
