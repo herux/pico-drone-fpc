@@ -23,7 +23,8 @@ CORE_UNIT_PATH = \
 	-Fu$(FPC_RTL) \
 	-Fu$(PICO_FPC_DIR)/src/hardware \
 	-Fu$(PICO_FPC_DIR)/src/pico \
-	-Fu$(PICO_FPC_DIR)/src/wifi
+	-Fu$(PICO_FPC_DIR)/src/wifi \
+	-Fu$(CURDIR)/examples/oled_i2c
 
 FPC_FLAGS = -Tembedded \
 	-Cparmv6m \
